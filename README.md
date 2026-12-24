@@ -74,7 +74,7 @@ mab demo --offline --approve-as "<your name>"
 pytest && mab eval
 ```
 
-The roadmap called for Java and Kafka; this version keeps the same architecture (services, events, sagas, gateway,
-scoped agents) in one Python process so it runs anywhere in seconds.
+Everything runs in one Python process, so it starts in seconds. The services only talk through events, so each one
+could move to its own process behind a broker such as Kafka.
 
 MIT licensed. Customers, accounts and payees are synthetic.
